@@ -1,0 +1,13 @@
+﻿fd
+fzf
+innounp
+jq
+lazygit
+mariadb
+mc
+nvm
+php
+ripgrep
+scoop-search
+sqlite
+tokei
